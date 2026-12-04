@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-25T22:03:18.871439+00:00",
+  "fetched_at": "2026-12-04T11:39:14.042066+00:00",
   "timezone": "America/New_York",
   "entries": {
     "2026-07-29|FOMC|FOMC利率决议": {
@@ -514,6 +514,24 @@
       ],
       "method": "direct_fed_speech",
       "source_tier": "official"
+    },
+    "2026-12-04|就业|非农就业发布": {
+      "fetched_at": "2026-12-04T11:39:14.041939+00:00",
+      "sources": [],
+      "method": "news_content_capture",
+      "source_tier": "unverified",
+      "queries": [
+        "site:cls.cn 美国 非农就业 数据",
+        "site:wallstreetcn.com 美国 非农就业 数据"
+      ],
+      "diagnostics": [
+        "候选域名不在允许范围：财联社",
+        "候选域名不在允许范围：财联社",
+        "候选域名不在允许范围：财联社",
+        "候选域名不在允许范围：华尔街见闻",
+        "候选域名不在允许范围：华尔街见闻",
+        "候选域名不在允许范围：华尔街见闻"
+      ]
     }
   }
 }
