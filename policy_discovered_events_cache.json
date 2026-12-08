@@ -1,31 +1,7 @@
 {
-  "fetched_at": "2026-12-07T22:00:43.549962+00:00",
+  "fetched_at": "2026-12-08T08:25:46.274710+00:00",
   "timezone": "America/New_York",
   "events": [
-    {
-      "date": "2026-10-23",
-      "category": "IPO",
-      "title": "Anthropic Unveils IPO Filing: To List as ANT on Nasdaq. AI Trade Roars Back?",
-      "status": "expired",
-      "importance": 88,
-      "confidence": 57,
-      "market_channels": [
-        "Nasdaq",
-        "流动性",
-        "成长股风险偏好",
-        "AI"
-      ],
-      "summary": "Moomoo：Anthropic Unveils IPO Filing: To List as ANT on Nasdaq. AI Trade Roars Back?；传导渠道：Nasdaq、流动性、成长股风险偏好、AI。",
-      "short_term": "非常规催化进入发酵期，短线观察QQQ、VXN、相关权重股和成交额是否确认风险偏好变化。",
-      "mid_term": "中期看事件是否改变资金流向、盈利预期、监管约束或指数权重预期。",
-      "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
-      "impact_days": 5,
-      "first_seen": "2026-10-29T22:00:41.529589+00:00",
-      "last_seen": "2026-10-30T22:00:36.001151+00:00",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUzM4bTktZlhHd095MzFZMGJtc0FSbWFsSzRtYll0OVFiQmJRT05JQ0lhRHZKSl9WcS1ITXZqVDUxWUdrdmRIUDZWR0xjYWtnTURfQm1TaTlXNG1aTmxsSmhQX3N5Z3FvbVg4dVhuNi1fbkJFeHVuaFRzYkRiQ1pGWlU5bXVyWEdmYlhtQmQwMUhpSzRTcG85Ty1CYW91YlZFYlc0RUNB?oc=5"
-      ]
-    },
     {
       "date": "2026-10-26",
       "category": "美联储讲话",
@@ -186,7 +162,7 @@
       "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
       "impact_days": 5,
       "first_seen": "2026-11-12T22:00:38.629172+00:00",
-      "last_seen": "2026-12-07T22:00:40.580847+00:00",
+      "last_seen": "2026-12-08T08:25:43.837835+00:00",
       "sources": [
         "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaXVYYktrU1E1ZExhRHBxcFlqUHl0am5ZeTYxWklPNndUWTZFbks3QWk5dV9RdGV0azIxLWFkdUkwLWNIamZadjExeTBqOGlkRHRsTjdSWklPb010am5TZzJtS3F0U1ZEUDNWMVpOSWFNWGcwVmdIeVFTM0ZtVWhOTGVGYTAxajh5aDVsUnpIUWVVZ3l1XzlmbGNqbUlCMWxubzN5VUZn?oc=5"
       ]
@@ -233,7 +209,7 @@
       "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
       "impact_days": 7,
       "first_seen": "2026-11-26T22:00:47.086466+00:00",
-      "last_seen": "2026-12-07T22:00:42.067286+00:00",
+      "last_seen": "2026-12-08T08:25:45.174367+00:00",
       "sources": [
         "https://news.google.com/rss/articles/CBMiREFVX3lxTE9TWUlNRFpjeGJJVnZOZTV2Ry1oRTN2emIyaDVtSmU0d2J4bXN6TVZhWFl2TFV2WjJUMDIzUEd2cDRTV1JE?oc=5"
       ]
@@ -257,7 +233,7 @@
       "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
       "impact_days": 7,
       "first_seen": "2026-11-24T22:00:40.218866+00:00",
-      "last_seen": "2026-12-07T22:00:41.517966+00:00",
+      "last_seen": "2026-12-08T08:25:44.676806+00:00",
       "sources": [
         "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFcwUG4wcjU1c2FXOEk0WmdiQUNsaElvUnlqcnp4UHhSal9RVzhoc2Z0eGxNb1pXYWJ0cjFrSzZkNTlHeXRGZkxteUdjR2ZtVzFfMzBYaFFBS245c1lkWHZ2VGF4ejlXbDRrNkJpWG1DZ2dYWEJiU0pHdGtfZ0tZNWVwUGFVd0pqclg3OWxMY3RwRE5Qbkl2TVU0VWp4U1JrWTdSLXZ3?oc=5",
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGtxZU9wMHJ2MjFZWWRzUkpzcTFWQ0xpSkY3YVJEbFFyWDV2b2Y5WmZqc1hsZFlXTjJRU2EwOHZCQlAzU1ZzNnFQLVlrTGZpZHNYVTRYVU5YcUNkVllOMkhlTTY1SHhBa3pqQW9mZGY0ZURUczZSRWtWMjM2YWRCQWktWnMwaVJ1eEFsc0JMTGpqOFYybW9MNWVR?oc=5"
@@ -306,7 +282,7 @@
       "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
       "impact_days": 7,
       "first_seen": "2026-12-01T11:59:39.184328+00:00",
-      "last_seen": "2026-12-07T22:00:41.517649+00:00",
+      "last_seen": "2026-12-08T08:25:44.676328+00:00",
       "sources": [
         "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ1dSQldDLVFHcFA1RlRxYlRiOTVrSnFLbGtXaWNJWmgzNklyMHRLMTRSV2R3bkE1TmF4Zk5fanZ0TXFuLXNxQW5IS1B6VURuenpjQlRIUXhJXy1FcjFvdGczY2NsbG1JR2RRdFAyR2pNdmMwSHhRTGQ3WS1RX0IySFZtdXlWdGZlMEhQOTRTSGV1WEotT3YyeG1YMmtDUHFxdjFWRUt1WHVmY1g1UVBMbkpvb2xYRG1oUXc?oc=5"
       ]
@@ -329,7 +305,7 @@
       "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
       "impact_days": 2,
       "first_seen": "2026-12-07T22:00:42.958190+00:00",
-      "last_seen": "2026-12-07T22:00:42.958190+00:00",
+      "last_seen": "2026-12-08T08:25:45.815653+00:00",
       "sources": [
         "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVREU0FtdlN4VzQzajZWWE5kdFhOdlhKb1BjQm1kRGV4dDQ5OGJvVzR5WjRGMjM1eTUtQWJ4bzlNSDY0WWxZVjJoNW52Z3pmTk8tUjhXOUhZaFRFQTNVLU5ZNk1sOENUcmFfOE9YTXd6M2RYX1YxeWJwdHUwNFhMVHdkS3I4ZlNMM01vNTMzUnNZT19ON1ktd0kyZmh3U1g0NUE?oc=5"
       ]
