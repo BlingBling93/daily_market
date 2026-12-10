@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T11:26:58.115812+00:00",
+  "fetched_at": "2026-12-10T22:02:35.121778+00:00",
   "timezone": "America/New_York",
   "entries": {
     "2026-07-29|FOMC|FOMC利率决议": {
@@ -516,7 +516,7 @@
       "source_tier": "official"
     },
     "2026-12-04|就业|非农就业发布": {
-      "fetched_at": "2026-12-10T11:26:56.528666+00:00",
+      "fetched_at": "2026-12-10T22:02:32.691126+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -534,7 +534,7 @@
       ]
     },
     "2026-12-09|FOMC|FOMC利率决议": {
-      "fetched_at": "2026-12-10T11:26:58.115670+00:00",
+      "fetched_at": "2026-12-10T22:02:34.650809+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -549,6 +549,20 @@
         "候选域名不在允许范围：华尔街见闻",
         "候选域名不在允许范围：华尔街见闻",
         "候选域名不在允许范围：华尔街见闻"
+      ]
+    },
+    "2026-12-10|IPO|The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ": {
+      "fetched_at": "2026-12-10T22:02:35.121655+00:00",
+      "sources": [],
+      "method": "news_content_capture",
+      "source_tier": "unverified",
+      "queries": [
+        "site:cls.cn The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ",
+        "site:wallstreetcn.com The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ"
+      ],
+      "diagnostics": [
+        "无候选文章：site:cls.cn The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ",
+        "无候选文章：site:wallstreetcn.com The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ"
       ]
     }
   }
