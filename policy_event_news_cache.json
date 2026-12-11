@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T12:19:49.970738+00:00",
+  "fetched_at": "2026-12-11T22:08:40.799483+00:00",
   "timezone": "America/New_York",
   "entries": {
     "2026-07-29|FOMC|FOMC利率决议": {
@@ -516,7 +516,7 @@
       "source_tier": "official"
     },
     "2026-12-04|就业|非农就业发布": {
-      "fetched_at": "2026-12-11T12:19:47.425609+00:00",
+      "fetched_at": "2026-12-11T22:08:38.312589+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -534,7 +534,7 @@
       ]
     },
     "2026-12-09|FOMC|FOMC利率决议": {
-      "fetched_at": "2026-12-11T12:19:49.414851+00:00",
+      "fetched_at": "2026-12-11T22:08:40.176426+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -552,7 +552,7 @@
       ]
     },
     "2026-12-10|IPO|The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ": {
-      "fetched_at": "2026-12-11T12:19:49.904642+00:00",
+      "fetched_at": "2026-12-11T22:08:40.608038+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -566,7 +566,7 @@
       ]
     },
     "2026-12-11|IPO|The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ": {
-      "fetched_at": "2026-12-11T12:19:49.970614+00:00",
+      "fetched_at": "2026-12-11T22:08:40.799356+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -578,6 +578,18 @@
         "无候选文章：site:cls.cn The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ",
         "无候选文章：site:wallstreetcn.com The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ"
       ]
+    },
+    "2026-12-11|美联储讲话|Fed讲话：Cook, Continuous Improvement in Financial Stability Analysis": {
+      "fetched_at": "2026-12-11T22:08:40.741575+00:00",
+      "summary": "美联储官网讲稿：﻿ Speech by Governor Cook on continuous improvement in financial stability analysis - Federal Reserve Board Skip to main content An official website of the United States Government Here's how you know Official websites use . gov website belongs to an official government organization in the United States.",
+      "conclusion": "基于美联储官网讲稿：正文显示利率缓和或盈利支撑，事件影响期内可维持基础动作但仍分批执行。",
+      "market_impact": "官网讲稿未披露即时市场反应；再以QQQ、10年美债与VXN验证实际传导。",
+      "stance": "偏友好",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+      ],
+      "method": "direct_fed_speech",
+      "source_tier": "official"
     }
   }
 }
