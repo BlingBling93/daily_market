@@ -1,53 +1,7 @@
 {
-  "fetched_at": "2026-12-10T22:00:43.178393+00:00",
+  "fetched_at": "2026-12-11T12:11:57.056434+00:00",
   "timezone": "America/New_York",
   "events": [
-    {
-      "date": "2026-10-26",
-      "category": "美联储讲话",
-      "title": "The Federal Reserve's decision this week will focus less on interest rates and more on whether C",
-      "status": "expired",
-      "importance": 88,
-      "confidence": 57,
-      "market_channels": [
-        "美债利率",
-        "FOMC预期",
-        "成长股估值"
-      ],
-      "summary": "富途牛牛：The Federal Reserve's decision this week will focus less on interest rates and more on whether C；传导渠道：美债利率、FOMC预期、成长股估值。",
-      "short_term": "非常规催化进入发酵期，短线观察QQQ、VXN、相关权重股和成交额是否确认风险偏好变化。",
-      "mid_term": "中期看事件是否改变资金流向、盈利预期、监管约束或指数权重预期。",
-      "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
-      "impact_days": 2,
-      "first_seen": "2026-10-29T22:00:43.997680+00:00",
-      "last_seen": "2026-10-30T22:00:46.148410+00:00",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVExaZWRGck5ydkp5dms3Z1JpYW1TanR6d0tvWGYxZkNCaGoyMjR3dEpyWHc4cFVITTg3UFRWSUJyZE9POUh6WHVnYUx1SkdzUWcwQlNiUFdnNmNUdV90SmJtTHdiVzRueHNTOTkyNkJFQ2RxNTZiZnF2T21YV1pxM2R6WW4zZTV2cHRuLU1fYlYzVldhd09vSmdUWllYdUVD?oc=5"
-      ]
-    },
-    {
-      "date": "2026-10-26",
-      "category": "IPO",
-      "title": "Anthropic publicly files for a Nasdaq IPO under the ticker symbol 'ANT.'",
-      "status": "expired",
-      "importance": 80,
-      "confidence": 57,
-      "market_channels": [
-        "Nasdaq",
-        "流动性",
-        "成长股风险偏好"
-      ],
-      "summary": "Moomoo：Anthropic publicly files for a Nasdaq IPO under the ticker symbol 'ANT.'；传导渠道：Nasdaq、流动性、成长股风险偏好。",
-      "short_term": "非常规催化进入发酵期，短线观察QQQ、VXN、相关权重股和成交额是否确认风险偏好变化。",
-      "mid_term": "中期看事件是否改变资金流向、盈利预期、监管约束或指数权重预期。",
-      "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
-      "impact_days": 5,
-      "first_seen": "2026-11-10T22:00:37.558945+00:00",
-      "last_seen": "2026-11-12T22:00:38.630284+00:00",
-      "sources": [
-        "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlZ4WTNMZ04xNUtpVEt4YkE0U1RsLVl5NVUwTXliRmY2RURpUGJTT01YendJNkJiUEJGeHl2enNpaWJralZpLXlPZGRkMkVPdzVkTEtsV1JyS2ZJSml1azFYMGNSUHdZTTc0UDhrclA0VkdxMkRWLVFFRFVGYzRSLXVIdS03V2VJd21fOEZpVnBzNnhoUDFrV1hSbm1TYzg4NU5XWE53?oc=5"
-      ]
-    },
     {
       "date": "2026-10-27",
       "category": "IPO",
@@ -162,7 +116,7 @@
       "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
       "impact_days": 5,
       "first_seen": "2026-11-12T22:00:38.629172+00:00",
-      "last_seen": "2026-12-10T22:00:40.528277+00:00",
+      "last_seen": "2026-12-11T12:11:54.235794+00:00",
       "sources": [
         "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaXVYYktrU1E1ZExhRHBxcFlqUHl0am5ZeTYxWklPNndUWTZFbks3QWk5dV9RdGV0azIxLWFkdUkwLWNIamZadjExeTBqOGlkRHRsTjdSWklPb010am5TZzJtS3F0U1ZEUDNWMVpOSWFNWGcwVmdIeVFTM0ZtVWhOTGVGYTAxajh5aDVsUnpIUWVVZ3l1XzlmbGNqbUlCMWxubzN5VUZn?oc=5"
       ]
@@ -233,7 +187,7 @@
       "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
       "impact_days": 7,
       "first_seen": "2026-11-24T22:00:40.218866+00:00",
-      "last_seen": "2026-12-10T22:00:41.357925+00:00",
+      "last_seen": "2026-12-11T12:11:55.204527+00:00",
       "sources": [
         "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFcwUG4wcjU1c2FXOEk0WmdiQUNsaElvUnlqcnp4UHhSal9RVzhoc2Z0eGxNb1pXYWJ0cjFrSzZkNTlHeXRGZkxteUdjR2ZtVzFfMzBYaFFBS245c1lkWHZ2VGF4ejlXbDRrNkJpWG1DZ2dYWEJiU0pHdGtfZ0tZNWVwUGFVd0pqclg3OWxMY3RwRE5Qbkl2TVU0VWp4U1JrWTdSLXZ3?oc=5",
         "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGtxZU9wMHJ2MjFZWWRzUkpzcTFWQ0xpSkY3YVJEbFFyWDV2b2Y5WmZqc1hsZFlXTjJRU2EwOHZCQlAzU1ZzNnFQLVlrTGZpZHNYVTRYVU5YcUNkVllOMkhlTTY1SHhBa3pqQW9mZGY0ZURUczZSRWtWMjM2YWRCQWktWnMwaVJ1eEFsc0JMTGpqOFYybW9MNWVR?oc=5"
@@ -252,13 +206,13 @@
         "半导体",
         "AI"
       ],
-      "summary": "Yicai：Chinese AI Chipmakers Seek to Fortify Supply Chain at Home as US Tightens Crubs；传导渠道：AI产业链、盈利预期、半导体、AI。",
+      "summary": "Yicai Global：Chinese AI Chipmakers Seek to Fortify Supply Chain at Home as US Tightens Crubs；传导渠道：AI产业链、盈利预期、半导体、AI。",
       "short_term": "非常规催化进入发酵期，短线观察QQQ、VXN、相关权重股和成交额是否确认风险偏好变化。",
       "mid_term": "中期看事件是否改变资金流向、盈利预期、监管约束或指数权重预期。",
       "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
       "impact_days": 7,
       "first_seen": "2026-11-26T22:00:47.859575+00:00",
-      "last_seen": "2026-12-02T22:00:45.852470+00:00",
+      "last_seen": "2026-12-11T12:11:55.204273+00:00",
       "sources": [
         "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZG5KQzM2ZDBNc2FBM0ZDSjJMakp1dktvYjBaUFAyeEVYY3pnd3huQlhLakcyNzRxY2ticDk3bUdKQmExcG1SMmVWZjJxNm5CVFlNZ2htam05dDRtWTdyZEdRSkxJanI2bE9DRVZZY0hMMzVZc01PWEUyWnFfLV9PSFpHMXRxRTJUOHlFb1RGdmVmcV91Ul83eDRBd0JZWGZ2YmJLZUFtZDczSGVEbjNTc09XNA?oc=5"
       ]
@@ -305,7 +259,7 @@
       "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
       "impact_days": 2,
       "first_seen": "2026-12-07T22:00:42.958190+00:00",
-      "last_seen": "2026-12-10T22:00:42.611219+00:00",
+      "last_seen": "2026-12-11T12:11:56.531447+00:00",
       "sources": [
         "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVREU0FtdlN4VzQzajZWWE5kdFhOdlhKb1BjQm1kRGV4dDQ5OGJvVzR5WjRGMjM1eTUtQWJ4bzlNSDY0WWxZVjJoNW52Z3pmTk8tUjhXOUhZaFRFQTNVLU5ZNk1sOENUcmFfOE9YTXd6M2RYX1YxeWJwdHUwNFhMVHdkS3I4ZlNMM01vNTMzUnNZT19ON1ktd0kyZmh3U1g0NUE?oc=5"
       ]
@@ -330,6 +284,30 @@
       "impact_days": 5,
       "first_seen": "2026-12-10T22:00:40.528775+00:00",
       "last_seen": "2026-12-10T22:00:40.528775+00:00",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmRFOHYwNTdqUGpDSVZTQWtyOHIxSFNsazdqcXpUTG5DYlJwUW1ZdENYa2RJbGxER21YV2FXLURtQ0dNTlZ1M2pOTVMwSUpmRHRwT0RocUFkV0pPWlNIaW9wcXB6bDRUdDMwQ3pRY2RJUWg1WjJYa2E1VjJFWHczSWtzS1F4MmlDNTFBR1dMRlZnN25pSTFLNXdVOHF4dTBMTUhINzFHSmtKUm95cmszd3hVb3ZHNWdWOXp5cmFLSEJkQQ?oc=5"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "category": "IPO",
+      "title": "The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ",
+      "status": "probable",
+      "importance": 76,
+      "confidence": 67,
+      "market_channels": [
+        "Nasdaq",
+        "流动性",
+        "成长股风险偏好",
+        "AI"
+      ],
+      "summary": "Moomoo：The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ；传导渠道：Nasdaq、流动性、成长股风险偏好、AI。",
+      "short_term": "非常规催化进入发酵期，短线观察QQQ、VXN、相关权重股和成交额是否确认风险偏好变化。",
+      "mid_term": "中期看事件是否改变资金流向、盈利预期、监管约束或指数权重预期。",
+      "long_term": "长期只有当事件改变科技股盈利中枢、监管框架或流动性环境时才调整核心配置。",
+      "impact_days": 5,
+      "first_seen": "2026-12-11T12:11:54.235568+00:00",
+      "last_seen": "2026-12-11T12:11:54.235568+00:00",
       "sources": [
         "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmRFOHYwNTdqUGpDSVZTQWtyOHIxSFNsazdqcXpUTG5DYlJwUW1ZdENYa2RJbGxER21YV2FXLURtQ0dNTlZ1M2pOTVMwSUpmRHRwT0RocUFkV0pPWlNIaW9wcXB6bDRUdDMwQ3pRY2RJUWg1WjJYa2E1VjJFWHczSWtzS1F4MmlDNTFBR1dMRlZnN25pSTFLNXdVOHF4dTBMTUhINzFHSmtKUm95cmszd3hVb3ZHNWdWOXp5cmFLSEJkQQ?oc=5"
       ]
