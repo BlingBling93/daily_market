@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T05:51:02",
-  "evaluated_samples": 1709,
-  "latest_evaluated_date": "2026-12-08",
+  "updated_at": "2026-12-16T05:49:08",
+  "evaluated_samples": 1730,
+  "latest_evaluated_date": "2026-12-09",
   "window_days": 20,
   "benchmark": "上证指数",
   "universe_excess_weight": 0.65,
@@ -10,78 +10,78 @@
     "1d": {
       "sample_count": 416,
       "date_count": 20,
-      "top_hit_rate": 0.5,
-      "strong_hit_rate": 0.5465,
-      "avg_effective_excess": 0.0257,
-      "avg_universe_excess": 0.0211,
-      "avg_benchmark_excess": 0.036,
-      "avg_loss": 0.1933
+      "top_hit_rate": 0.5082,
+      "strong_hit_rate": 0.5549,
+      "avg_effective_excess": 0.039,
+      "avg_universe_excess": 0.0286,
+      "avg_benchmark_excess": 0.0663,
+      "avg_loss": 0.1909
     },
     "2d": {
       "sample_count": 416,
       "date_count": 20,
-      "top_hit_rate": 0.5424,
-      "strong_hit_rate": 0.5556,
-      "avg_effective_excess": 0.0699,
-      "avg_universe_excess": 0.0628,
-      "avg_benchmark_excess": 0.0897,
-      "avg_loss": 0.1881
+      "top_hit_rate": 0.5738,
+      "strong_hit_rate": 0.5751,
+      "avg_effective_excess": 0.0999,
+      "avg_universe_excess": 0.0829,
+      "avg_benchmark_excess": 0.1495,
+      "avg_loss": 0.1827
     },
     "5d": {
       "sample_count": 416,
       "date_count": 20,
-      "top_hit_rate": 0.4915,
-      "strong_hit_rate": 0.5503,
-      "avg_effective_excess": 0.1203,
-      "avg_universe_excess": 0.1139,
-      "avg_benchmark_excess": 0.1044,
-      "avg_loss": 0.1923
+      "top_hit_rate": 0.5574,
+      "strong_hit_rate": 0.578,
+      "avg_effective_excess": 0.2111,
+      "avg_universe_excess": 0.1896,
+      "avg_benchmark_excess": 0.241,
+      "avg_loss": 0.1799
     },
     "10d": {
-      "sample_count": 409,
+      "sample_count": 419,
       "date_count": 20,
-      "top_hit_rate": 0.5968,
-      "strong_hit_rate": 0.6037,
-      "avg_effective_excess": 0.2957,
-      "avg_universe_excess": 0.2466,
-      "avg_benchmark_excess": 0.4175,
-      "avg_loss": 0.1527
+      "top_hit_rate": 0.5167,
+      "strong_hit_rate": 0.5929,
+      "avg_effective_excess": 0.2966,
+      "avg_universe_excess": 0.258,
+      "avg_benchmark_excess": 0.398,
+      "avg_loss": 0.1576
     },
     "20d": {
-      "sample_count": 410,
+      "sample_count": 412,
       "date_count": 20,
-      "top_hit_rate": 0.7742,
-      "strong_hit_rate": 0.6873,
-      "avg_effective_excess": 1.0266,
-      "avg_universe_excess": 0.8453,
-      "avg_benchmark_excess": 1.4078,
-      "avg_loss": 0.1267
+      "top_hit_rate": 0.7097,
+      "strong_hit_rate": 0.6422,
+      "avg_effective_excess": 0.6758,
+      "avg_universe_excess": 0.5716,
+      "avg_benchmark_excess": 0.8889,
+      "avg_loss": 0.1294
     }
   },
   "parameter_diagnostics": [
     {
       "group": "动作:暂不配置",
       "samples": "327",
-      "hit_1d": "54%",
-      "hit_5d": "58%",
-      "hit_20d": "60%",
-      "excess_1d": "+0.00%",
+      "hit_1d": "55%",
+      "hit_5d": "56%",
+      "hit_20d": "54%",
+      "excess_1d": "-0.01%",
       "loss_1d": "0.18"
     },
     {
       "group": "动作:持有观察",
-      "samples": "53",
-      "hit_1d": "51%",
-      "hit_5d": "52%",
-      "hit_20d": "67%",
-      "excess_1d": "+0.10%",
+      "samples": "51",
+      "hit_1d": "53%",
+      "hit_5d": "51%",
+      "hit_20d": "56%",
+      "excess_1d": "+0.20%",
       "loss_1d": "0.23"
     },
     {
       "group": "动作:等回调",
-      "samples": "20",
-      "hit_1d": "47%",
-      "hit_5d": "7%",
+      "samples": "19",
+      "hit_1d": "42%",
+      "hit_5d": "11%",
       "hit_20d": "0%",
       "excess_1d": "+0.05%",
       "loss_1d": "0.10"
@@ -90,7 +90,7 @@
       "group": "动作:减仓降温",
       "samples": "13",
       "hit_1d": "62%",
-      "hit_5d": "100%",
+      "hit_5d": "92%",
       "hit_20d": "100%",
       "excess_1d": "-0.71%",
       "loss_1d": "0.39"
@@ -106,21 +106,21 @@
     },
     {
       "group": "分数:<58",
-      "samples": "354",
-      "hit_1d": "54%",
-      "hit_5d": "57%",
-      "hit_20d": "54%",
-      "excess_1d": "+0.02%",
-      "loss_1d": "0.19"
+      "samples": "355",
+      "hit_1d": "55%",
+      "hit_5d": "55%",
+      "hit_20d": "51%",
+      "excess_1d": "+0.00%",
+      "loss_1d": "0.18"
     },
     {
       "group": "分数:58-67",
-      "samples": "62",
-      "hit_1d": "56%",
+      "samples": "58",
+      "hit_1d": "55%",
       "hit_5d": "57%",
-      "hit_20d": "64%",
-      "excess_1d": "-0.11%",
-      "loss_1d": "0.23"
+      "hit_20d": "55%",
+      "excess_1d": "-0.01%",
+      "loss_1d": "0.22"
     },
     {
       "group": "分数:68-71",
@@ -133,39 +133,39 @@
     },
     {
       "group": "状态:非过热",
-      "samples": "380",
-      "hit_1d": "54%",
-      "hit_5d": "57%",
-      "hit_20d": "62%",
+      "samples": "378",
+      "hit_1d": "55%",
+      "hit_5d": "55%",
+      "hit_20d": "54%",
       "excess_1d": "+0.02%",
-      "loss_1d": "0.19"
+      "loss_1d": "0.18"
     },
     {
       "group": "状态:短线过热",
-      "samples": "39",
-      "hit_1d": "55%",
-      "hit_5d": "48%",
-      "hit_20d": "12%",
+      "samples": "38",
+      "hit_1d": "53%",
+      "hit_5d": "53%",
+      "hit_20d": "14%",
       "excess_1d": "-0.16%",
       "loss_1d": "0.26"
     },
     {
       "group": "风格:tech",
-      "samples": "100",
-      "hit_1d": "45%",
-      "hit_5d": "41%",
-      "hit_20d": "8%",
-      "excess_1d": "+0.38%",
-      "loss_1d": "0.26"
+      "samples": "99",
+      "hit_1d": "48%",
+      "hit_5d": "53%",
+      "hit_20d": "15%",
+      "excess_1d": "+0.27%",
+      "loss_1d": "0.25"
     },
     {
       "group": "风格:advanced_manufacturing",
       "samples": "40",
       "hit_1d": "57%",
-      "hit_5d": "59%",
-      "hit_20d": "80%",
-      "excess_1d": "-0.13%",
-      "loss_1d": "0.17"
+      "hit_5d": "55%",
+      "hit_20d": "69%",
+      "excess_1d": "-0.07%",
+      "loss_1d": "0.18"
     }
   ]
 }
