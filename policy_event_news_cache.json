@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T10:16:41.599798+00:00",
+  "fetched_at": "2026-12-16T22:02:31.827691+00:00",
   "timezone": "America/New_York",
   "entries": {
     "2026-07-29|FOMC|FOMC利率决议": {
@@ -534,7 +534,7 @@
       ]
     },
     "2026-12-09|FOMC|FOMC利率决议": {
-      "fetched_at": "2026-12-16T10:16:41.047930+00:00",
+      "fetched_at": "2026-12-16T22:02:31.045209+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -566,7 +566,7 @@
       ]
     },
     "2026-12-11|IPO|The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ": {
-      "fetched_at": "2026-12-16T10:16:41.498136+00:00",
+      "fetched_at": "2026-12-16T22:02:31.513602+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -592,7 +592,7 @@
       "source_tier": "official"
     },
     "2026-12-12|IPO|The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ": {
-      "fetched_at": "2026-12-16T10:16:41.533708+00:00",
+      "fetched_at": "2026-12-16T22:02:31.576226+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -606,7 +606,7 @@
       ]
     },
     "2026-12-13|IPO|The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ": {
-      "fetched_at": "2026-12-16T10:16:41.568071+00:00",
+      "fetched_at": "2026-12-16T22:02:31.642302+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -620,7 +620,7 @@
       ]
     },
     "2026-12-14|IPO|The IPO That Asks You to Buy AI Hype Today and Get Paid Years Later - Heard on the Street -- WSJ": {
-      "fetched_at": "2026-12-16T10:16:41.599667+00:00",
+      "fetched_at": "2026-12-16T22:02:31.703202+00:00",
       "sources": [],
       "method": "news_content_capture",
       "source_tier": "unverified",
@@ -641,6 +641,18 @@
       "stance": "待确认",
       "sources": [
         "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm"
+      ],
+      "method": "direct_fed_speech",
+      "source_tier": "official"
+    },
+    "2026-12-16|美联储讲话|Fed讲话：Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy": {
+      "fetched_at": "2026-12-16T22:02:31.827114+00:00",
+      "summary": "美联储官网讲稿：﻿ Speech by Vice Chair for Supervision Bowman on cross currents in the U. economy and outlook for monetary policy - Federal Reserve Board Skip to main content An official website of the United States Government Here's how you know Official websites use .",
+      "conclusion": "基于美联储官网讲稿：已阅读正文但未形成明确方向，继续观察利率、VXN和权重股反应。",
+      "market_impact": "官网讲稿未披露即时市场反应；再以QQQ、10年美债与VXN验证实际传导。",
+      "stance": "待确认",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
       ],
       "method": "direct_fed_speech",
       "source_tier": "official"
